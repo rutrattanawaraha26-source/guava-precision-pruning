@@ -11,8 +11,8 @@ export default defineConfig({
   },
   // Vercel serves this directory as static frontend assets.
   publicDir: false,
-  build: {
-    outDir: 'public',
+build: {
+  outDir: 'dist',
     emptyOutDir: true
   }
 });
